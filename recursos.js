@@ -136,7 +136,7 @@
 
   function tarjeta(r, origen) {
     var url = r.url + (r.url.indexOf("?") === -1 ? "?" : "&") + "ref=" + encodeURIComponent(origen || "otro");
-    return '<a class="c' + (r.destacado ? " d" : "") + '" href="' + esc(url) + '">' +
+    return '<a class="c' + (r.destacado ? " d" : "") + '" href="' + esc(url) + '" target="_blank" rel="noopener">' +
       '<div class="ic"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONOS[r.icono] + "</svg></div>" +
       '<p class="et">' + esc(r.etiqueta) + "</p>" +
       '<h3 class="ti">' + esc(r.titulo) + "</h3>" +
