@@ -15,6 +15,7 @@
  *
  * Reglas automáticas:
  *   - Nunca muestra la tarjeta de la página donde está (según el subdominio).
+ *   - Los enlaces abren en una pestaña nueva.
  *   - En mentoria.juanvotruba.com no muestra nada.
  *   - La mentoría siempre va primero y destacada.
  *
@@ -75,16 +76,6 @@
       cta: "Calcular mi número",
       url: "https://retiro.juanvotruba.com",
       icono: "meta"
-    },
-    {
-      id: "calculadora",
-      activo: true,
-      etiqueta: "Calculadora · Ecuador",
-      titulo: "Costos de invertir desde Ecuador",
-      texto: "Compara comisiones, ISD y transferencias antes de invertir.",
-      cta: "Ver la calculadora",
-      url: "https://calculadora.juanvotruba.com",
-      icono: "calculadora"
     }
   ];
 
@@ -153,8 +144,7 @@
     if (actual === "mentoria") return;
 
     var excluir = (cont.getAttribute("data-excluir") || "")
-      .split(",").map(function (s) { return s.trim().toLowerCase(); }).filter(Boolean);
-    var max = parseInt(cont.getAttribute("data-max"), 10) || 4;
+      .split(",").map(function (s) { return s.trim().toLowerCase(); }).filter(Boolean);    var max = parseInt(cont.getAttribute("data-max"), 10) || 4;
 
     var lista = RECURSOS.filter(function (r) {
       return r.activo && r.id !== actual && excluir.indexOf(r.id) === -1;
