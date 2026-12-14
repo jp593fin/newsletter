@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@500&family=Poppins:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
 
@@ -25,7 +25,6 @@
 <div class="brand">
 <b>Juan Votruba</b>
 <span>Construye tu libertad.</span>
-<i>Lunes en Wall Street</i>
 </div>
 </div>
 </header>
@@ -34,8 +33,9 @@
 <section class="hero">
 <div class="wrap">
 <div class="hero-l">
+<div class="eyebrow dot">Lunes en Wall Street</div>
 <h1>Entiende el mercado.<br>Invierte con criterio.</h1>
-<p class="lead">Cada lunes, una lectura breve para invertir en EE. UU. desde Latinoamérica. Entiende qué mueve el mercado, cómo afecta a tus inversiones y qué puedes aprender de ello.<br><br>Con datos verificables. Sin fórmulas mágicas ni promesas.</p>
+<p class="lead">Cada lunes, una lectura breve para invertir en EE. UU. desde Latinoamérica: qué mueve el mercado, cómo afecta a tus inversiones y una idea para poner en práctica. Con cifras verificables, sin promesas.</p>
 
 <form class="signup" data-kit action="https://app.kit.com/forms/10216672/subscriptions" method="post">
 <label class="sr" for="email-hero">Tu email</label>
@@ -45,16 +45,48 @@
 <p class="msg" role="status" aria-live="polite"></p>
 <div class="micro">Gratis. Cada lunes. Te llegará un correo para confirmar tu suscripción. Cancela cuando quieras.</div>
 
-<div class="bonus">
-<div class="cover" aria-hidden="true"><u></u><s>Plantilla 3 ETFs</s></div>
-<div>
-<em>Te regalo al suscribirte</em>
-<strong>Plantilla de portafolio de 3 ETFs</strong>
-<p>Excel gratis: elige tu perfil, ve cuánto comprar de cada ETF y cómo rebalancear.</p>
-</div>
-</div>
 </div>
 
+<div class="gift">
+<div class="eyebrow">Regalo de bienvenida · Excel</div>
+<h2>Tu plantilla de portafolio de 3 ETFs</h2>
+<p>Elige tu perfil, ve cuánto comprar de cada ETF y cómo rebalancear. Recíbela al confirmar tu suscripción.</p>
+<svg class="portada" viewBox="0 0 400 500" role="img" aria-label="Portada de la plantilla de portafolio de 3 ETFs">
+<defs>
+<linearGradient id="pf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#211D16"/><stop offset=".55" stop-color="#0D0B08"/></linearGradient>
+<linearGradient id="oro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE38A"/><stop offset="1" stop-color="#E0AE00"/></linearGradient>
+</defs>
+<rect width="400" height="500" rx="16" fill="url(#pf)"/>
+<rect x="14.5" y="14.5" width="371" height="471" rx="8" fill="none" stroke="#F5C518" stroke-opacity=".28"/>
+<g fill="none" stroke="url(#oro)" transform="translate(292 366)">
+<circle r="150" stroke-width="1" stroke-opacity=".18"/>
+<circle r="112" stroke-width="1.5" stroke-opacity=".35"/>
+<circle r="74" stroke-width="10" stroke-dasharray="143 12" transform="rotate(-90)"/>
+</g>
+<text x="40" y="62" fill="#fff" font-size="15" font-weight="600" letter-spacing="3">JUAN VOTRUBA</text>
+<rect x="40" y="80" width="44" height="3" fill="url(#oro)"/>
+<text x="40" y="150" fill="#fff" font-size="34" font-weight="300">Plantilla de</text>
+<text x="40" y="190" fill="#fff" font-size="34" font-weight="300">portafolio</text>
+<text x="40" y="272" fill="url(#oro)" font-size="76" font-weight="700" letter-spacing="-2">3 ETFs</text>
+<text x="40" y="454" fill="#fff" fill-opacity=".72" font-size="13" font-weight="600" letter-spacing="4">EXCEL</text>
+</svg>
+</div>
+</div>
+</section>
+
+<section class="sample">
+<div class="wrap">
+<div class="sample-t">
+<div class="eyebrow">Una mirada al interior</div>
+<h2>Así se lee Lunes en Wall&nbsp;Street.</h2>
+<p>Un ejemplo de cómo conecto las noticias del mercado con los conceptos que importan al invertir a largo plazo.</p>
+<ol class="partes">
+<li><b>01</b><div><h3>La noticia que importa</h3><p>Aquí, los resultados de NVIDIA y por qué te afectan aunque no tengas la acción.</p></div></li>
+<li><b>02</b><div><h3>La cifra, con fecha de corte</h3><p>Una caída de 31,9% en NVIDIA equivale a cerca de 2,6 puntos en VOO.</p></div></li>
+<li><b>03</b><div><h3>Una idea para llevarte</h3><p>Cómo un fondo indexado se ajusta solo cuando una empresa cae.</p></div></li>
+</ol>
+<a class="btn" href="#email-hero">Quiero recibirlo</a>
+</div>
 <div class="hero-r">
 <div class="mail" aria-hidden="true">
 <div class="mail-h">
