@@ -207,3 +207,23 @@ h2{margin:0;font-size:44px;line-height:1.1;font-weight:700;letter-spacing:-.02em
   .tag{margin-left:0;text-align:left}
   .tag::before{margin-left:0}
 }
+
+/* Que se vea que la pagina continua */
+html{scroll-behavior:smooth}
+.hero .wrap{padding-top:56px;padding-bottom:56px}
+.sample{background:var(--cream)}
+.sample .wrap{padding-top:56px;align-items:flex-start}
+.bajar{align-self:flex-start;color:var(--ocre);font-weight:700;font-size:16px;text-decoration:none;padding:6px 0}
+.bajar:hover{text-decoration:underline}
+@media (max-width:860px){
+  .hero .wrap{padding-top:40px}
+  .sample .wrap{padding-top:56px}
+  .bajar{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.hero .wrap{padding-top:44px;padding-bottom:36px}
+.hero-l{gap:20px}
+.hero-l .msg{margin:0}
+.hero-l .msg:empty{margin-top:-20px}
+.bajar{margin-top:-6px}
+@media (max-width:860px){.hero .wrap{padding-top:40px;padding-bottom:56px}}
