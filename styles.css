@@ -227,3 +227,8 @@ html{scroll-behavior:smooth}
 .hero-l .msg:empty{margin-top:-20px}
 .bajar{margin-top:-6px}
 @media (max-width:860px){.hero .wrap{padding-top:40px;padding-bottom:56px}}
+
+/* Un solo bloque: ejemplo + lo que llega cada lunes */
+.sample .wrap{padding-bottom:24px}
+.band-c .wrap{padding-top:40px;gap:28px}
+@media (max-width:860px){.sample .wrap{padding-bottom:16px}.band-c .wrap{padding-top:32px}}
